@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inscription</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="page-connexion">
+
+  <div class="div-formulaire">
+
+    <img class="logo" src="images/logos/logo-netflix.png" alt="Logo Netflix" />
+    
+    <h1 class="titre-formulaire">Inscription</h1>
+
+   <form class="formulaire" id="formInscription">
+
+  <label class="label" for="pseudo">Pseudo</label>
+  <input class="champ-formulaire" type="text" id="pseudo" placeholder="Votre pseudo" />
+
+  <label class="label" for="email">Email</label>
+  <input class="champ-formulaire" type="email" id="email" placeholder="exemple@email.com" />
+
+  <label class="label" for="motdepasse">Mot de passe</label>
+  <input class="champ-formulaire" type="password" id="motdepasse" placeholder="Votre mot de passe" />
+
+  <label class="label" for="confirmer">Confirmer le mot de passe</label>
+  <input class="champ-formulaire" type="password" id="confirmer" placeholder="Confirmez votre mot de passe" />
+
+  <label class="label">Genre</label>
+  <div class="checkboxs">
+    <label>
+      <input type="radio" name="genre" value="homme" /> Homme
+    </label>
+
+    <label>
+      <input type="radio" name="genre" value="femme" /> Femme
+    </label>
+  </div>
+
+  <p id="message"></p>
+
+  <button class="bouton-rouge" type="submit">S'inscrire</button>
+
+</form>
+
+    <a class="lien" href="connexion.html">Se connecter</a>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+

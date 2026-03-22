@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Night Agent – Fiche</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+</head>
+
+<body>
+  
+  <div id="menu-overlay" class="overlay" hidden></div>
+
+  <nav id="side-menu" class="side-menu" aria-label="Menu latéral" aria-hidden="true">
+    <button id="close-menu" class="close-menu" type="button" aria-label="Fermer le menu">×</button>
+
+    <a href="#resume">Résumé</a>
+    <a href="#cartes">Cartes</a>
+    <a href="#saison1">Saison 1</a>
+    <a href="#saison2">Saison 2</a>
+    <a href="#apropos">À propos</a>
+    <a href="profil.html">Mon Profil</a>
+  </nav>
+
+  <header class="bloc-1">
+    <img class="logo" src="images/logos/logo-netflix.png" alt="Logo Netflix" />
+
+    <button id="toggle-theme" class="btn-theme" type="button">Mode sombre</button>
+
+    <button
+      id="burger-btn"
+      class="burger-btn"
+      type="button"
+      aria-label="Ouvrir le menu"
+      aria-controls="side-menu"
+      aria-expanded="false"
+    >
+      ☰
+    </button>
+  </header>
+
+  <main>
+    <section class="bloc-2 animation-opacite">
+      <div class="sous-bloc-1">
+        <img class="image" src="images/thenightagent.jpg" alt="Affiche de The Night Agent" />
+      </div>
+
+      <div class="sous-bloc-2">
+        <h1 class="titre animation-opacite">The Night Agent</h1>
+        <p class="description animation-opacite">
+          Alors qu'il assure le Night Action de la Maison-Blanche, Peter, un agent du FBI, reçoit un appel
+          de détresse et se voit chargé de protéger Rose, experte en cybersécurité.
+        </p>
+        <p class="description animation-opacite">2 saisons</p>
+        <p class="description animation-opacite">16+ – violence</p>
+      </div>
+    </section>
+    
+    <section class="bloc-4 animation-opacite" id="cartes">
+      <p class="titre">Cartes – Personnages</p>
+
+      <div class="cardsGrid">
+        <article class="card" data-id="peter">
+          <a href="https://i.pinimg.com/1200x/22/8e/c1/228ec1cedaae645687f7704a8b8f30d8.jpg"
+            class="glightbox"
+            data-title="Peter Sutherland"
+          >
+            <img class="cardImg" src="https://i.pinimg.com/1200x/22/8e/c1/228ec1cedaae645687f7704a8b8f30d8.jpg" alt="Peter Sutherland" />
+          </a>
+          <div class="cardBody">
+            <h2 class="cardTitle">Peter Sutherland</h2>
+            <button class="heart" type="button">&#9825;</button>
+          </div>
+        </article>
+
+        <article class="card" data-id="rose">
+          <a href="https://i.pinimg.com/736x/aa/a5/13/aaa51326256dafb38e9655a885115ab7.jpg"
+            class="glightbox"
+            data-title="Rose Larkin"
+          >
+            <img class="cardImg" src="https://i.pinimg.com/736x/aa/a5/13/aaa51326256dafb38e9655a885115ab7.jpg" alt="Rose Larkin" />
+          </a>
+          <div class="cardBody">
+            <h2 class="cardTitle">Rose Larkin</h2>
+            <button class="heart" type="button">&#9825;</button>
+          </div>
+        </article>
+
+        <article class="card" data-id="diane">
+          <a href="https://i.pinimg.com/736x/5a/f5/73/5af573f3b76f9515e7186f401a44e47c.jpg"
+            class="glightbox"
+            data-title="Diane Farr"
+          >
+            <img class="cardImg" src="https://i.pinimg.com/736x/5a/f5/73/5af573f3b76f9515e7186f401a44e47c.jpg" alt="Diane Farr" />
+          </a>
+          <div class="cardBody">
+            <h2 class="cardTitle">Diane Farr</h2>
+            <button class="heart" type="button">&#9825;</button>
+          </div>
+        </article>
+
+        <article class="card" data-id="chelsea">
+          <a href="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:280,cw:720,ch:720,q:80,w:720/nh9FwtjiafzJFqtAGYkBfX.jpg"
+            class="glightbox"
+            data-title="Chelsea Arrington"
+          >
+            <img class="cardImg" src="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:280,cw:720,ch:720,q:80,w:720/nh9FwtjiafzJFqtAGYkBfX.jpg" alt="Chelsea Arrington" />
+          </a>
+          <div class="cardBody">
+            <h2 class="cardTitle">Chelsea Arrington</h2>
+            <button class="heart" type="button">&#9825;</button>
+          </div>
+        </article>
+
+        <article class="card" data-id="noor">
+          <a href="https://hips.hearstapps.com/hmg-prod/images/noor-the-night-agent-6799016d4475d.jpg?crop=0.332xw:0.498xh;0.577xw,0.111xh&resize=1200:*"
+            class="glightbox"
+            data-title="Noor Taheri"
+          >
+            <img class="cardImg" src="https://hips.hearstapps.com/hmg-prod/images/noor-the-night-agent-6799016d4475d.jpg?crop=0.332xw:0.498xh;0.577xw,0.111xh&resize=1200:*" alt="Noor Taheri" />
+          </a>
+          <div class="cardBody">
+            <h2 class="cardTitle">Noor Taheri</h2>
+            <button class="heart" type="button">&#9825;</button>
+          </div>
+        </article>
+
+        <article class="card" data-id="maddie">
+          <a href="https://i.pinimg.com/1200x/5a/f2/14/5af21405181122768c6b4c4767b58892.jpg"
+            class="glightbox"
+            data-title="Maddie Redfield"
+          >
+            <img class="cardImg" src="https://i.pinimg.com/1200x/5a/f2/14/5af21405181122768c6b4c4767b58892.jpg" alt="Maddie Redfield" />
+          </a>
+          <div class="cardBody">
+            <h2 class="cardTitle">Maddie Redfield</h2>
+            <button class="heart" type="button">&#9825;</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="bloc-4" id="resume">
+      <p class="titre">Résumé</p>
+      <p class="description">
+        The Night Agent est une série d’action et de suspense où Peter Sutherland, un jeune agent du FBI,
+        est entraîné dans une conspiration au cœur du gouvernement américain. Travaillant de nuit dans le
+        sous-sol de la Maison-Blanche, il reçoit un appel qui bouleversera sa vie.
+      </p>
+    </section>
+
+    <section class="bloc-5">
+      <article class="sous-bloc-1" id="saison1">
+        <p class="titre">Saison 1</p>
+        <p class="description">
+          Peter Sutherland, agent du FBI affecté de nuit à la Maison-Blanche, se retrouve impliqué dans une conspiration
+          qui menace les plus hautes sphères du pouvoir.
+        </p>
+      </article>
+
+      <article class="sous-bloc-1" id="saison2">
+        <p class="titre">Saison 2</p>
+        <p class="description">
+          Après les événements de Washington, Peter est envoyé sur une mission à l’étranger et affronte une nouvelle
+          menace encore plus dangereuse.
+        </p>
+      </article>
+    </section>
+
+    <section class="bloc-6" id="apropos">
+      <p class="titre">À propos de The Night Agent</p>
+      <p class="description">Création : Shawn Ryan</p>
+      <p class="description">
+        Genres : Séries politiques, inspirées de livres, d’action et de suspense, productions américaines.
+      </p>
+      <p class="description">Catégorie d’âge : 16+ – violence</p>
+    </section>
+  </main>
+
+ <div id="notif">Ajouté aux favoris </div>
+ <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
